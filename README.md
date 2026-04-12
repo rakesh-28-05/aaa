@@ -1,1 +1,1 @@
-"#My Git Repsitory" 
+"#My Git Repository" 
